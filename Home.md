@@ -46,11 +46,13 @@ conda env create --name smk-tuto --file envs/smk-tuto.yaml
 ```
 source activate smk-tuto
 ```
+* download data from [this repo](https://bitbucket.org/snakemake/snakemake-tutorial)
+
 * create first rule
 ```
 touch /rules/bwa_map.smk
 ```
-```smk
+```py
 # in /rules/bwa_map.smk
 rule bwa_map:
     input:
@@ -60,7 +62,7 @@ rule bwa_map:
         "mapped_reads/A.bam"
     shell:
         "bwa mem {input} | samtools view -Sb - > {output}"
-~~~
+```
 
 * create the snakemake master file
 ```
@@ -72,5 +74,14 @@ rule all:
   input:
     "mapped_reads/A.bam"
 
-include: "rules/other.smk"
+include: "rules/bwa_map.smk"
+```
+
+* check the workflow (dry run or generate a trace without running the scripts)
+```
+snakemake -np
+```
+* run the workflow
+```
+snakemake
 ```
