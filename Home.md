@@ -1,3 +1,11 @@
+## Goal - Setup - Progress
+
+Develop a workflow for ATAC-seq data analysis. 
+* from sequencing results to comparative analysis report
+* using snakemake as workflow manager
+* using conda as environment manager
+* using singularity as container (OS manager)
+
 # How to create a workflow with [Snakemake](https://snakemake.readthedocs.io/en/stable/index.html)
 
 * On Windows, please use [Vagrant](https://www.vagrantup.com/) (tutorial TODO)
