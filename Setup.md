@@ -83,7 +83,9 @@ rm Miniconda3-latest-Linux-x86_64.sh
 vagrant ssh
 ```
 
-## Create project
+Next: [Setup the project](Project)
+
+## --WIP--
 
 * Create conda environment
 ```sh
