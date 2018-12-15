@@ -9,5 +9,8 @@ Developing a workflow for ATAC-seq data analysis.
 * install VirtualBox (Windows)
 * install Vagrant (Windows)
 * install Conda (Linux)
-2. Setup the project
+2. [Setup the project](Project)
+* create a repository on GitHub or GitLab
+* install GitKraken
+* install Atom
 
