@@ -1,36 +1,82 @@
 ## [Goal](Home) - Setup - Progress
 
 ### Setup on Windows
-[VirtualBox](https://www.virtualbox.org/) is a tool to run virtual OS. It allows us to run a Linux distribution as a software on our windows machine.
-
-[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual environment. It will allows us to run the virtual OS without graphic interface and communicate with Linux via Command Line Interface and ssh.
-
+[VirtualBox](https://www.virtualbox.org/) is a tool to run virtual machines. It allows us to run a Linux distribution as a software on our windows machine.
 * Download VirtualBox
+* Install VirtualBox
 
+[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual machines. It will allows us to run Linux without graphic interface and communicate with it via Command Line Interface and ssh.
 * Download Vagrant
 * Install Vagrant
 
-Install virtual box
-install box ubuntu/bionic64
+Install and run a virtual machine with Linux using Vagrant
+* open the terminal (GIT bash)
+```
+cd Documents
+mkdir Vagrant
+cd Vagrant
+vagrant init ubuntu/bionic64
+vagrant up
+```
+
+Move inside the Linux virtual machine
+```
+vagrant ssh
+```
+
+Now that you are "inside linux, you follow to instructions of "Setup on Linux" section.
+
+Note that when you wish to stop Linux virtual machine you need to first exit the ssh connection 
+```CTRL+D```
+Then stop the virtual machine
+```
+vagrant halt
+```
+To enter again in the Linux virtual machine, execute
+```
+cd ~/Documents/Vagrant
+vagrant up
+vagrant ssh
+```
 
 ### Setup on Linux
-# How to create a workflow with [Snakemake](https://snakemake.readthedocs.io/en/stable/index.html)
+[Miniconda](https://conda.io/miniconda.html) Is a tool to manage environment. It allows us to install software from a "recipe" that ensure which version of the software will be use.
 
-* On Windows, please use [Vagrant](https://www.vagrantup.com/) (tutorial TODO)
-* Install [Miniconda](https://conda.io/miniconda.html)
+* Install Miniconda
 ```sh
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 sudo bash Miniconda3-latest-Linux-x86_64.sh
 ```
-* Reconfigure bash
-
-do not add conda to your PATH but activate conda base instead
-```sh
-# in ~/.bashrc
-# export PATH="/opt/conda/bin:$PATH"
+* accept the licence
+press ```ENTER``` to display the licence, press ```SPACE``` to jump to the end, enter ```yes``` to accept the licence
+* choose where miniconda will be installed
+```
+/opt/conda
+```
+* modify the PATH
+enter ```no```
+* modify .bashrc
+open .bashrc
+```
+vim .bashrc
+```
+go to last line, press ```insert```, and add the following lines
+```
+# Activate conda base environment at startup
 . /opt/conda/etc/profile.d/conda.sh
 conda activate base
 ```
+save modification by pressing ```ESC```, ```:x```, ```ENTER```
+
+remove the installer
+```
+rm Miniconda3-latest-Linux-x86_64.sh
+```
+restart vagrant by pressing ```CTRL+D``` and run
+```
+vagrant ssh
+```
+
 * Create conda environment
 ```sh
 mkdir envs
