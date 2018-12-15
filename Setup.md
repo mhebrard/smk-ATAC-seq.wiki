@@ -24,20 +24,27 @@ Move inside the Linux virtual machine
 vagrant ssh
 ```
 
-Now that you are "inside linux, you follow to instructions of "Setup on Linux" section.
-
-Note that when you wish to stop Linux virtual machine you need to first exit the ssh connection 
-```CTRL+D```
-Then stop the virtual machine
+Some Notes about Vagrant coontrols
+* Launch the virtual machine
+```
+vagrant up
+```
+* Enter Linux
+```
+vagrant ssh
+```
+* Exit Linux
+```
+CRTL+D
+```
+* Stop the virtual machine
 ```
 vagrant halt
 ```
-To enter again in the Linux virtual machine, execute
-```
-cd ~/Documents/Vagrant
-vagrant up
-vagrant ssh
-```
+
+Please note that the folder on windows that contain the Vagrantfile (```~/Documents/Vagrant/```) is shared with Linux virtual machine (```/vagrant/```). It is suggested to work in that folder if we want to be able to edit your files from both OS.
+
+Now we can enter Linux virtual machine and follow the instructions of "Setup on Linux" section.
 
 ### Setup on Linux
 [Miniconda](https://conda.io/miniconda.html) Is a tool to manage environment. It allows us to install software from a "recipe" that ensure which version of the software will be use.
@@ -54,8 +61,10 @@ press ```ENTER``` to display the licence, press ```SPACE``` to jump to the end, 
 /opt/conda
 ```
 * modify the PATH
+
 enter ```no```
 * modify .bashrc
+
 open .bashrc
 ```
 vim .bashrc
@@ -67,15 +76,16 @@ go to last line, press ```insert```, and add the following lines
 conda activate base
 ```
 save modification by pressing ```ESC```, ```:x```, ```ENTER```
-
-remove the installer
+* remove the installer
 ```
 rm Miniconda3-latest-Linux-x86_64.sh
 ```
-restart vagrant by pressing ```CTRL+D``` and run
+* restart vagrant by pressing ```CTRL+D``` and run
 ```
 vagrant ssh
 ```
+
+## Create project
 
 * Create conda environment
 ```sh
