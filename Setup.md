@@ -1,6 +1,4 @@
-## [Goal](Home) - Setup - Progress
-
-### Setup on Windows
+## Setup the environment manager on Windows
 [VirtualBox](https://www.virtualbox.org/) is a tool to run virtual machines. It allows us to run a Linux distribution as a software on our windows machine.
 * Download VirtualBox
 * Install VirtualBox
@@ -24,7 +22,7 @@ Move inside the Linux virtual machine
 vagrant ssh
 ```
 
-Some Notes about Vagrant coontrols
+Some Notes about Vagrant controls
 * Launch the virtual machine
 ```
 vagrant up
@@ -44,9 +42,9 @@ vagrant halt
 
 Please note that the folder on windows that contain the Vagrantfile (```~/Documents/Vagrant/```) is shared with Linux virtual machine (```/vagrant/```). It is suggested to work in that folder if we want to be able to edit your files from both OS.
 
-Now we can enter Linux virtual machine and follow the instructions of "Setup on Linux" section.
+Now we can enter Linux virtual machine and follow the instructions of "Setup the environment manager on Linux" section.
 
-### Setup on Linux
+## Setup the environment manager on Linux
 [Miniconda](https://conda.io/miniconda.html) Is a tool to manage environment. It allows us to install software from a "recipe" that ensure which version of the software will be use.
 
 * Install Miniconda
