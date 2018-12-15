@@ -1,6 +1,12 @@
 ## [Goal](Home) - Setup - Progress
 
-### Setup on windows
+### Setup on Windows
+[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual environment. It will allows us to run a Linux OS from a windows machine and communicate with Linux by Command Line Interface and ssh.
+* Download Vagrant
+* Install Vagrant
+
+Install virtual box
+install box ubuntu/bionic64
 
 ### Setup on Linux
 # How to create a workflow with [Snakemake](https://snakemake.readthedocs.io/en/stable/index.html)
