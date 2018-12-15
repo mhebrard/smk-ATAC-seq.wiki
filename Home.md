@@ -1,7 +1,10 @@
-## Goal - [Setup](Setup) - Progress
-
-Develop a workflow for ATAC-seq data analysis. 
+## Goal
+Developing a workflow for ATAC-seq data analysis. 
 * from sequencing results to comparative analysis report
 * using snakemake as workflow manager
 * using conda as environment manager
 * using singularity as container (OS manager)
+
+1. [Setup the environment manager](Setup)
+2. Setup the project
+
