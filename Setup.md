@@ -1,7 +1,12 @@
 ## [Goal](Home) - Setup - Progress
 
 ### Setup on Windows
-[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual environment. It will allows us to run a Linux OS from a windows machine and communicate with Linux by Command Line Interface and ssh.
+[VirtualBox](https://www.virtualbox.org/) is a tool to run virtual OS. It allows us to run a Linux distribution as a software on our windows machine.
+
+[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual environment. It will allows us to run the virtual OS without graphic interface and communicate with Linux via Command Line Interface and ssh.
+
+* Download VirtualBox
+
 * Download Vagrant
 * Install Vagrant
 
