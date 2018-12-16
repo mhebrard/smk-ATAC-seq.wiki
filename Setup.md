@@ -68,7 +68,7 @@ enter ```yes```
 * open a new terminal
 * create an environment for snakemake
 ```
-conda create --name snake -c bioconda -c conda-forge snakemake-minimal
+conda create --name snake -c bioconda -c conda-forge snakemake-minimal graphviz
 ```
 enter ```y``` to confirm the creation of the environment
 * modify .bashrc
@@ -91,76 +91,3 @@ rm Miniconda3-latest-Linux-x86_64.sh
 * Open a new terminal
 
 Next: [Setup the project](Project)
-
-## --WIP--
-
-* Create conda environment
-```sh
-mkdir envs
-touch envs/smk-tuto.yaml
-```
-```yaml
-# in /envs/smk-tuto.yaml
-channels:
-  - bioconda
-  - conda-forge
-dependencies:
-  - snakemake-minimal =5.2.4
-  - python =3.6
-  - jinja2 =2.10
-  - networkx =2.1
-  - matplotlib =2.2.3
-  - graphviz =2.38.0
-  - bcftools =1.9
-  - samtools =1.9
-  - bwa =0.7.17
-  - pysam =0.15.0
-```
-
-* create the environment
-```
-conda env create --name smk-tuto --file envs/smk-tuto.yaml
-```
-* activate the environment
-```
-source activate smk-tuto
-```
-* download data from [this repo](https://bitbucket.org/snakemake/snakemake-tutorial)
-
-* create first rule
-```
-touch /rules/bwa_map.smk
-```
-```py
-# in /rules/bwa_map.smk
-rule bwa_map:
-    input:
-        "data/genome.fa",
-        "data/samples/A.fastq"
-    output:
-        "mapped_reads/A.bam"
-    shell:
-        "bwa mem {input} | samtools view -Sb - > {output}"
-```
-
-* create the snakemake master file
-```
-touch Snakefile
-```
-```
-# in /Snakefile
-rule all:
-  input:
-    "mapped_reads/A.bam"
-
-include: "rules/bwa_map.smk"
-```
-
-* check the workflow (dry run or generate a trace without running the scripts)
-```
-snakemake -np
-```
-* run the workflow
-```
-snakemake
-```
