@@ -5,6 +5,7 @@ Developing a workflow for ATAC-seq data analysis.
 * using conda as environment manager
 * using singularity as container (OS manager)
 
+## Tutorial
 1. [Setup the environment manager](Setup)
 * install Git (Windows)
 * install VirtualBox (Windows)
@@ -17,4 +18,10 @@ Developing a workflow for ATAC-seq data analysis.
 * Download data
 * Create project structure
 3. [First workflow](First)
-
+* create config
+* create rules
+* create Snakefile
+* test workflow
+* create DAG
+* run workflow
+-END-
