@@ -14,4 +14,7 @@ Developing a workflow for ATAC-seq data analysis.
 * create a repository on GitHub or GitLab
 * install GitKraken
 * install Atom
+* Download data
+* Create project structure
+3. [First workflow](First)
 
