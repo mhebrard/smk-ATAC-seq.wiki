@@ -6,6 +6,7 @@ Developing a workflow for ATAC-seq data analysis.
 * using singularity as container (OS manager)
 
 1. [Setup the environment manager](Setup)
+* install Git (Windows)
 * install VirtualBox (Windows)
 * install Vagrant (Windows)
 * install Conda (Linux)
