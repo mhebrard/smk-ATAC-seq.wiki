@@ -1,9 +1,13 @@
 ## Setup the environment manager on Windows
-[VirtualBox](https://www.virtualbox.org/) is a tool to run virtual machines. It allows us to run a Linux distribution as a software on our windows machine.
+[Git](https://git-scm.com/downloads) is a Source Code Manager that allows team development and version control.
+* Download Git for Windows
+* Install Git
+
+[VirtualBox](https://www.virtualbox.org/) is a Virtualization software that allows to run a Linux distribution as a software on our windows machine.
 * Download VirtualBox
 * Install VirtualBox
 
-[Vagrant](https://www.vagrantup.com/) is a tool to manage virtual machines. It will allows us to run Linux without graphic interface and communicate with it via Command Line Interface and ssh.
+[Vagrant](https://www.vagrantup.com/) is a Virtual Machine Manager that allows to run Linux without graphic interface and communicate with it via Command Line Interface and ssh.
 * Download Vagrant
 * Install Vagrant
 
