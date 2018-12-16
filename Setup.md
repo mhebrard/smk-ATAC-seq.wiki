@@ -64,28 +64,31 @@ press ```ENTER``` to display the licence, press ```SPACE``` to jump to the end, 
 ```
 * modify the PATH
 
-enter ```no```
+enter ```yes```
+* open a new terminal
+* create an environment for snakemake
+```
+conda create --name snake -c bioconda -c conda-forge snakemake-minimal
+```
+enter ```y``` to confirm the creation of the environment
 * modify .bashrc
-
-open .bashrc
 ```
 vim .bashrc
 ```
-go to last line, press ```insert```, and add the following lines
+press ```insert```, and modify the last lines as follow
 ```
-# Activate conda base environment at startup
+# added by Miniconda3 installer
+# export PATH="/opt/conda/bin:$PATH"
+# activate conda and snakemake environment by default
 . /opt/conda/etc/profile.d/conda.sh
-conda activate base
+conda activate snake
 ```
 save modification by pressing ```ESC```, ```:x```, ```ENTER```
 * remove the installer
 ```
 rm Miniconda3-latest-Linux-x86_64.sh
 ```
-* restart vagrant by pressing ```CTRL+D``` and run
-```
-vagrant ssh
-```
+* Open a new terminal
 
 Next: [Setup the project](Project)
 
