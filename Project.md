@@ -1,3 +1,4 @@
+## Install software
 [GitHub](https://github.com/) or [GitLab](https://gitlab.com/) are online repositories that comes with handy tools for project management and especially version control.
 * Create an account on [GitHub](https://github.com/) or [GitLab](https://gitlab.com/)
 * Create a new repository from the Git* website
@@ -14,4 +15,23 @@ In Gitkraken, click on the folder icon on top left, then ```Clone```, select a G
 [Atom](https://atom.io/) is a modern text editor with plenty of features to ease your code.
 * Install Atom
 * Open the root of the Git project with Atom
-  
+
+## Get example data 
+* navigate to the working directory (our Git* project)
+* download snakemake tutorial project
+```
+wget https://bitbucket.org/snakemake/snakemake-tutorial/get/v5.2.3.tar.bz2
+tar -xf v5.2.3.tar.bz2 --strip 1
+rm v5.2.3.tar.bz2
+rm environment.yaml
+```
+* create project structure
+```
+touch Snakefile
+mkdir configs
+mkdir envs
+mkdir rules
+mkdir scripts
+```
+
+Next: [First workflow](First)
