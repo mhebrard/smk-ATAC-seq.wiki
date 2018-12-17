@@ -46,6 +46,13 @@ vagrant halt
 
 Please note that the folder on windows that contain the Vagrantfile (```~/Documents/Vagrant/```) is shared with Linux virtual machine (```/vagrant/```). It is suggested to work in that folder if we want to be able to edit your files from both OS.
 
+We can also share another folder (for example our storage server) with Linux by editing the Vagrantfile and adding the following line
+```
+# in Vagrantfile
+# mount windows G: drive in Linux
+config.vm.synced_folder "g:", "/mnt/G", type: "nfs"
+```
+
 Now we can enter Linux virtual machine and follow the instructions of "Setup the environment manager on Linux" section.
 
 ## Setup the environment manager on Linux
