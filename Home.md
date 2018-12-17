@@ -24,4 +24,7 @@ Developing a workflow for ATAC-seq data analysis.
 * test workflow
 * create DAG
 * run workflow
+
 -END-
+
+Clone the project from [here](https://github.com/mhebrard/smk-ATAC-seq/tree/tutorial)
