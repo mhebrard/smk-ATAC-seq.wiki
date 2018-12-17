@@ -69,3 +69,5 @@ snakemake
 execute the workflow and generate ```results``` folder
 
 -END-
+
+Clone the project from [here](https://github.com/mhebrard/smk-ATAC-seq/tree/tutorial)
