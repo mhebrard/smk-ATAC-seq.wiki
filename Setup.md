@@ -75,7 +75,7 @@ enter ```yes```
 * open a new terminal
 * create an environment for snakemake
 ```
-conda create --name snake -c bioconda -c conda-forge snakemake-minimal graphviz
+conda create --name snake -c bioconda -c conda-forge snakemake-minimal graphviz pandas
 ```
 enter ```y``` to confirm the creation of the environment
 * modify .bashrc
