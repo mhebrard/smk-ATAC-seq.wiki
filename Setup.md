@@ -94,7 +94,7 @@ vim .bashrc
 press ```insert```, and modify the last lines as follow
 ```
 # added by Miniconda3 installer
-# export PATH="/opt/conda/bin:$PATH"
+export PATH="/opt/conda/bin:$PATH"
 # activate conda and snakemake environment by default
 . /opt/conda/etc/profile.d/conda.sh
 conda activate snake
