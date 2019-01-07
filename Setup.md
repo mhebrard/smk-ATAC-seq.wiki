@@ -52,6 +52,15 @@ We can also share another folder (for example our storage server) with Linux by 
 # mount windows G: drive in Linux
 config.vm.synced_folder "g:", "/mnt/G", type: "nfs"
 ```
+We can also specify a cap of memory and cpus for the virtual machine by editing the Vagrantfile
+```
+# in Vagrantfile
+# Setup memory and cpu cap
+config.vm.provider "virtualbox" do |vb|
+  vb.memory = 100000
+  vb.cpus = 20
+end
+```
 
 Now we can enter Linux virtual machine and follow the instructions of "Setup the environment manager on Linux" section.
 
