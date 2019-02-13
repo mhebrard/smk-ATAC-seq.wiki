@@ -12,9 +12,14 @@ Click on ```Generate SSH Key and add it to ...```, that would register our machi
 * Clone the repository
 In Gitkraken, click on the folder icon on top left, then ```Clone```, select a Git* repository, a location then press ```Clone```
 
-[Atom](https://atom.io/) is a modern text editor with plenty of features to ease your code.
-* Install Atom
-* Open the root of the Git project with Atom
+[Visual Studio Code](https://code.visualstudio.com/) is a text editor that become handy to develop modern applications
+* Install Code
+* Install extensions
+In menu `View / Extensions`, search for "Material Icon Theme" and install. Click on "reload" button in the extension lists, then "activate" in the popup.
+* Open your project
+in menu `File / Open Folder` select your Git* project location
+* Open terminal
+in menu `View / Terminal`
 
 ## Get example data 
 * navigate to the working directory (our Git* project)
