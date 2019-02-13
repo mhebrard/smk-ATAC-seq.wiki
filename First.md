@@ -1,9 +1,9 @@
 * create default config that point to datafiles
 ```
-touch config/default.yaml
+touch configs/default.yaml
 ```
 ```yaml
-# in /config/default.yaml
+# in /configs/default.yaml
 samples:
     A: data/samples/A.fastq
     B: data/samples/B.fastq
@@ -41,7 +41,7 @@ rule merge:
 ```py
 # in /Snakefile
 # Load config
-configfile: "config/default.yaml"
+configfile: "configs/default.yaml"
 
 # Target rule
 rule all:
